@@ -59,6 +59,14 @@ export const PROJECTS: PortfolioItem[] = [
     image: "/JanLee-Screenshot.png",
   },
   {
+    name: "Richard Engmann Ministries",
+    url: "richardengmann.com",
+    category: "Ministry & Nonprofit",
+    description:
+      "A ministry site built around live-streamed services, a podcast, and event listings, with clear paths to watch, partner, or invite him to speak.",
+    image: "/richardengmann.png",
+  },
+  {
     name: "Eclean Pro Services",
     url: "ecleanproservices.com",
     category: "Home & Commercial Services",
