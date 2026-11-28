@@ -31,7 +31,7 @@ export const PROJECTS: PortfolioItem[] = [
     category: "Restaurant & Delivery",
     description:
       "An ordering-first site for a Ghanaian restaurant in Chicago, built to drive same-day delivery orders and showcase the daily menu.",
-    image: "/komla.png",
+    image: "/komla.webp",
   },
   {
     name: "EY Plumbing Solution",
