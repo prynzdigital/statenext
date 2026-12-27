@@ -67,6 +67,14 @@ export const PROJECTS: PortfolioItem[] = [
     image: "/richardengmann.png",
   },
   {
+    name: "SOC Alliance",
+    url: "socalliance.org",
+    category: "Ministry & Nonprofit",
+    description:
+      "A nonprofit site for a Chicago South Side community alliance, built around its scholarship, economic development, community, and health programs, with donations front and center.",
+    image: "/socalliance.webp",
+  },
+  {
     name: "Eclean Pro Services",
     url: "ecleanproservices.com",
     category: "Home & Commercial Services",
